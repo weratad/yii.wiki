@@ -1,0 +1,1 @@
+https://www.nomkhonwaan.com/2015/08/01/how-to-install-php-mysql-nginx-on-windows-10
